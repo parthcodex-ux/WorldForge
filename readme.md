@@ -1,8 +1,12 @@
-## 🌍 WorldForge
+# 🌍 WorldForge
 
 WorldForge is a browser-based 3D world generator built using JavaScript and Three.js . It Creates random landscapes featuring mountains, valleys, lakes, forests and snowy peaks.
 
 I strated this project to explore procedural generation and learn how mathematical algorithms can be used to create interactive 3D environments.
+
+## 🎬 Project Preview
+
+![WorldForge Demo](src/assets/DEMO.gif)
 
 ## ✨ Features
 
