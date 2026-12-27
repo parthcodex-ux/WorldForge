@@ -6,7 +6,7 @@ I strated this project to explore procedural generation and learn how mathematic
 
 ## 🎬 Project Preview
 
-![WorldForge Demo](src/assets/DEMO.gif)
+![WorldForge Demo](https://github.com/parthcodex-ux/WorldForge/raw/main/src/assets/DEMO.gif)
 
 ## ✨ Features
 
